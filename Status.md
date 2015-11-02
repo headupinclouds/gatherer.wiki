@@ -6,9 +6,10 @@
 camera_test             | [RE][1] |    ?    |    ?    |         ?        |       ?      |
 preview                 |    x    |    x    |    x    |         x        |       ?      |
 ogles_gpgpu_test        |    x    |    x    |    x    |         x        |       ?      |
-qt-camera               |    ?    |    ?    |    ?    |         ?        |       ?      |
+qt-camera               | [RE][2] |    ?    |    ?    |         ?        |       ?      |
 preview-qt              |    ?    |    ?    |    ?    |         ?        |       ?      |
 opencv-qt-video         |    x    |    x    |    x    |         x        |       ?      |
 OGLESGPGPUVideoCam      |    ?    |    ?    |    ?    |         x        |       x      |
 
 [1]: https://github.com/headupinclouds/gatherer/issues/47
+[2]: https://github.com/headupinclouds/gatherer/issues/48
