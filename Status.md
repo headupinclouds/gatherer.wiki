@@ -9,7 +9,7 @@ ogles_gpgpu_test        |    x    |    x    |    x    |         x        |      
 qt-camera               | [RE][2] |    ?    |    ?    |         ?        |       ?      |
 preview-qt              | [RE][3] |    ?    |    ?    |         ?        |       ?      |
 opencv-qt-video         |    x    |    x    |    x    |         x        |       ?      |
-OGLESGPGPUVideoCam      |    ?    |    ?    |    ?    |         x        |       x      |
+OGLESGPGPUVideoCam      | **ok**  |    ?    |    ?    |         x        |       x      |
 
 [1]: https://github.com/headupinclouds/gatherer/issues/47
 [2]: https://github.com/headupinclouds/gatherer/issues/48
