@@ -7,7 +7,7 @@ camera_test             | [RE][1] |    ?    |    ?    |      [RE][1]     |      
 preview                 |    x    |    x    |    x    |         x        |       ?      |
 ogles_gpgpu_test        |    x    |    x    |    x    |         x        |       ?      |
 qt-camera               | [RE][2] |    ?    |    ?    |      [RE][4]     |       ?      |
-preview-qt              | [RE][3] |    ?    |    ?    |         ?        |       ?      |
+preview-qt              | [RE][3] |    ?    |    ?    | **ok** (*synth*) |       ?      |
 opencv-qt-video         |    x    |    x    |    x    |         x        |       ?      |
 OGLESGPGPUVideoCam      | **ok**  |    ?    |    ?    |         x        |       x      |
 
