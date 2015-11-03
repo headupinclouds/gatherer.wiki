@@ -3,7 +3,7 @@
 
                         | iOS 9.0 | iOS 9.1 | iOS 8.4 | Android (API 19) | OSX (libcxx) | 
 ------------------------|---------|---------|---------|------------------|--------------|
-camera_test             | [RE][1] |    ?    |    ?    |      [RE][1]     |    **ok**    |
+camera_test             | [RE][1] |    ?    | [RE][1] |      [RE][1]     |    **ok**    |
 preview                 |    x    |    x    |    x    |         x        |    **ok**    |
 ogles_gpgpu_test        |    x    |    x    |    x    |         x        |    **ok**    |
 qt-camera               | [RE][2] |    ?    |    ?    |      [RE][4]     |    **ok**    |
