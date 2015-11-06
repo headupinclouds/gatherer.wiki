@@ -10,8 +10,10 @@ qt-camera               | **ok**  |  **ok** | **ok**  |      [RE][4]     |    **
 preview-qt              | [RE][3] | [RE][3] | [RE][3] | **ok** (*synth*) |    **ok**    |
 opencv-qt-video         |    x    |    x    |    x    |         x        |    **ok**    |
 OGLESGPGPUVideoCam      | **ok**  | **ok**  | **ok**  |         x        |       x      |
+declarative-camera      | **ok**  | **ok**  | **ok**  | **ok**           |    [RE][5]   |
 
 [1]: https://github.com/headupinclouds/gatherer/issues/47
 [2]: https://github.com/headupinclouds/gatherer/issues/48
 [3]: https://github.com/headupinclouds/gatherer/issues/49
 [4]: https://github.com/headupinclouds/gatherer/issues/50
+[5]: https://github.com/headupinclouds/gatherer/issues/55
