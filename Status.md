@@ -11,7 +11,7 @@ preview-qt                           | [RE][3] | [RE][3] | [RE][3] | **ok** (*sy
 opencv-qt-video                      |    x    |    x    |    x    |         x        |    **ok**    |
 OGLESGPGPUVideoCam                   | **ok**  | **ok**  | **ok**  |         x        |       x      |
 declarative-camera                   | **ok**  | **ok**  | **ok**  | **ok**           |    [RE][5]   |
-qmlvideofilter                       |  ???    | **ok**  | ???     | **ok**           |     ???      |
+qmlvideofilter                       |  ???    | **ok**  | ???     | **ok**           |    [RE][5]?  |
 
 [1]: https://github.com/headupinclouds/gatherer/issues/47
 [2]: https://github.com/headupinclouds/gatherer/issues/48
