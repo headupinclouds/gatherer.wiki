@@ -1,13 +1,24 @@
-Sample using qmlvideofilter on Android:
+List available targets:
+```
+grep -o -e "^.*-apk:" _builds/android-ndk-r10e-api-19-armeabi-v7a-neon-Release/Makefile
+```
 
-Step 1:
+Results in:
+```
+qt-camera-apk:
+declarative-camera-apk:
+qmlvideofilter-apk:
+preview-qt-apk:
+```
+
+After building...
+
 ```
 ./bin/build-android.sh
 ```
 
-For qmlvideofilter we end up with an `QtApp-release-unsigned.apk`, which we can run like this...
+We actually end up with an application called `QtApp-release-unsigned.apk`, which we can run from the command line with an included bash utility like this...
 
-Step 2:
 ```
 ./bin/launch_apk.sh _builds/android-ndk-r10e-api-19-armeabi-v7a-neon-Release/src/app/qmlvideofilter/bin/QtApp-release-unsigned.apk
 ```
