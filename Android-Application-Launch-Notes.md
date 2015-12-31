@@ -20,7 +20,7 @@ After building...
 We actually end up with an application called `QtApp-release-unsigned.apk`, which we can run from the command line with an included bash utility like this...
 
 ```
-./bin/launch_apk.sh _builds/android-ndk-r10e-api-19-armeabi-v7a-neon-Release/src/app/qmlvideofilter/bin/QtApp-release-unsigned.apk
+./bin/launch_apk.sh _builds/android-ndk-r10e-api-19-armeabi-v7a-neon-Release/src/app/qmlvideofilter/bin/QtApp-debug.apk
 ```
 
 You can also launch applications by specifying a `--target` option to the `polly` `build.py` utility.  This might look something like this:
