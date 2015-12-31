@@ -1,9 +1,9 @@
-List available targets:
+List available targets for a known toolchain, such as `android-ndk-r10e-api-19-armeabi-v7a-neon`:
 ```
 grep -o -e "^.*-apk:" _builds/android-ndk-r10e-api-19-armeabi-v7a-neon-Release/Makefile
 ```
 
-Results in:
+Output:
 ```
 qt-camera-apk:
 declarative-camera-apk:
