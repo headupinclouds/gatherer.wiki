@@ -1,0 +1,1 @@
+https://wiki.qt.io/How-to-debug-Qt-applications-on-Android-device
